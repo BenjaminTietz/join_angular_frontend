@@ -1,0 +1,5 @@
+# BTECH legal routes 20261213
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^(?:imprint|privacy-policy)/?$ index.html [L]
+</IfModule>
